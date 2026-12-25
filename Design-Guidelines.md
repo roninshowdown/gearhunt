@@ -1,5 +1,7 @@
 # GearHunt – Design-Guidelines
 
+**Aktuelle Abweichung für `playground/`:** Design D, stilisierte 3D-Formen und klare Silhouetten statt zwingender Tuschekonturen. 57° Neigung, 34° vertikales Sichtfeld als Startwerte. Forward+ für Windows, Compatibility für den Surface-Test. Die älteren Renderer-Fragen unten betreffen den Vorgänger. Sichtbarkeit im Koop ist noch nicht validiert.
+
 **Stand:** 4. November 2026  
 **Status:** Visuelle Leitlinien aus Referenzanalyse und Design-Q&A. Ergänzt [GameSpec.md](GameSpec.md), Abschnitt 1.1 und 1.9.
 

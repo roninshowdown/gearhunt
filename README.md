@@ -1,5 +1,11 @@
 # Gearhunt
 
+[Windows-Playtest herunterladen](builds/GearHunt-Erlenfurt.zip) · [Nächste Agenten-Session](AGENTS.md) · [Übergabe und nächste Schritte](docs/HANDOFF.md)
+
+![Erlenfurt – Aufnahme aus dem Windows-Build](docs/visuals/Erlenfurt-high.png)
+
+**Neuer 3D-Playtest:** [Erlenfurt](playground/README.md) – `playground/project.godot` öffnen. Das Projekt im Stammverzeichnis bleibt das frühere Sample.
+
 Top-down-Roguelite im Stil von Brotato mit manuellem Angriff, Fantasy-Klassen und organischer Shader-Grafik. Godot 4.7, GDScript.
 
 ## Starten

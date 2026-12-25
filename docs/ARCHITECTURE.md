@@ -1,5 +1,7 @@
 # Architektur
 
+Neuentwicklung: [Erlenfurt](../playground/README.md) ist ein getrenntes Godot-Projekt. Die folgenden Abschnitte beziehen sich auf das alte Wellen-Sample im Stammverzeichnis.
+
 ## Grundidee
 Die Simulation ist vom Rendering getrennt und läuft mit festen 60 Ticks pro Sekunde auf dem Host. Offline ist der eigene PC der Host, daher gibt es nur einen Spielablauf für Solo, Lokal-Koop und Online-Koop.
 

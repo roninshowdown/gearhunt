@@ -157,6 +157,8 @@ Wiederbelebungsdauer, Bedingungen, zurückgewonnene Lebenspunkte und ein möglic
 
 ### 1.9 Visuelle Gestaltung
 
+**Nachtrag Erlenfurt (25.12.2026):** Für den neuen 3D-Playground hat Design D Vorrang: modellierte, facettierte Fantasyformen, warme Vegetation, steile ARPG-Perspektive. Die früheren Cel-Shading- und Outline-Vorgaben sind hier Vergleichswerte. Ziel Windows mit Forward+, zweites Testprofil für Surface Pro 4 mit Compatibility. Spielinhalte werden selbst generiert, keine Asset-Packs. Die folgenden Punkte dokumentieren den vorherigen Entwurf.
+
 Die verbindlichen visuellen Leitlinien stehen in [Design-Guidelines.md](Design-Guidelines.md). Kurzformel: *Ravenswatch-Technik und -Lesbarkeit, gefüllt mit der Farbe und Welt von Sacred 2.*
 
 Bestätigt sind:
