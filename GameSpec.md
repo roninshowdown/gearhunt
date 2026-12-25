@@ -205,6 +205,8 @@ Die Auswahl orientiert sich teilweise an den [Brotato-Werten](https://brotato.wi
 
 ## 3. Offene Themen und Einstieg für die nächste Q&A
 
+**Offene Designfrage: Welches Leitmotiv macht GearHunt unverwechselbar?** Der Traum in *Shape of Dreams* ist ein Beispiel für ein verbindendes Thema, keine Vorgabe für GearHunt. Unser eigenes Motiv soll sich in der Welt und den Gegnern zeigen und beim Spielen spürbar sein. Prüffrage: Welche Entscheidung beim Finden, Ausrüsten oder Teilen von Beute gäbe es ohne dieses Thema nicht?
+
 Die nächste Themenrunde beginnt bei den zuletzt geänderten **Talentbäumen pro aktiver Fähigkeit**.
 
 1. **Fähigkeitsbezogene Talentbäume:** Aufbau, Größe, Voraussetzungen, zulässige Verbesserungen, Punktekosten, Rücksetzen und möglicher Ausbau passiver Fähigkeiten.

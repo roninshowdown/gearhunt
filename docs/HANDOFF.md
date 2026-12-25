@@ -42,6 +42,8 @@ Optional: mit Python 3.13 und `bpy==5.3.1` in eigener Umgebung die Modelle neu e
 
 ## Nächste Session – Reihenfolge und Abnahme
 
+- [ ] **Leitmotiv mit dem Nutzer besprechen** (GameSpec, Abschnitt 3). Drei eigene Ideen mit je einem Boss und einer konkreten Loot- oder Koop-Entscheidung skizzieren. Noch kein Thema festlegen oder umsetzen.
+
 1. **Playtest vor Features.** Feedback zu Kamerahöhe, Zoom, Bewegung, Verdeckung und Optik auswerten. Falls noch keines vorliegt, Referenzbilder reproduzieren, Ecken und Brücke ablaufen, Baum-Ausblendung und Überlappungen am Ufer prüfen. Erste Kandidaten: abrupte Baumwechsel, Kontakt von Figur und Boden, Materialdetails an Brücke und Ruinen. Vorher/Nachher mit gleicher Kamera vergleichen. Nicht voreilig den Stil wechseln.
 2. **Surface wirklich testen.** Compatibility startet mit 1200×800, 30-FPS-Limit und reduzierten Effekten. Beide Profile liefen auf einer RTX 3070 Ti, nicht auf dem Surface Pro 4 i7/16 GB. Dort Fensterbetrieb, 3:2, Eingabe, Bildrate nach längerer Laufzeit und Grafikfehler protokollieren. Kein FPS-Versprechen. High-Profil nicht für Low beschneiden.
 3. **Nach visueller Freigabe: erster echter Treffer.** Layout und Kollisionen aus `kit.gd` in gemeinsame Simulationsdaten verlagern. Zuerst Tests für Reichweite, Richtung, Abklingzeit und genau einen Treffer pro Schwung an einem Übungsziel. Dann Ziel, HP, Trefferfeedback und eine lesbare gegnerische Warnfläche darstellen. Kein allgemeiner Roll- oder Sprungbefehl. Animation bleibt von Schaden getrennt. Keine neuen Netzwerkregeln im Renderer.
